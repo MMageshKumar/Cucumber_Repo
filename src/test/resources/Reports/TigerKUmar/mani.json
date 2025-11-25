@@ -1,0 +1,86 @@
+[
+  {
+    "line": 2,
+    "elements": [
+      {
+        "line": 4,
+        "name": "Function of search select addtoCart finally see the loginpage",
+        "description": "",
+        "id": "verify-one-full-flow-of-order-the-product;function-of-search-select-addtocart-finally-see-the-loginpage",
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "duration": 26136180000,
+              "status": "passed"
+            },
+            "line": 5,
+            "name": "Already in the target page",
+            "match": {
+              "location": "TargetStepDefinition.already_in_the_target_page()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 16941515000,
+              "status": "passed"
+            },
+            "line": 6,
+            "name": "Select the product what you want",
+            "match": {
+              "location": "TargetStepDefinition.select_the_product_what_you_want()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "error_message": "org.openqa.selenium.WebDriverException: unknown error: cannot determine loading status\nfrom disconnected: received Inspector.detached event\n  (Session info: chrome\u003d99.0.4844.82)\nBuild info: version: \u00274.1.0\u0027, revision: \u002787802e897b\u0027\nSystem info: host: \u0027MMAGESHKUMAR-1\u0027, ip: \u0027192.168.0.102\u0027, os.name: \u0027Windows 10\u0027, os.arch: \u0027x86\u0027, os.version: \u002710.0\u0027, java.version: \u00271.8.0_321\u0027\nDriver info: org.openqa.selenium.chrome.ChromeDriver\nCommand: [62cca6d17706f526597471507dd6d0fe, executeScript {script\u003darguments[0].click(), args\u003d[{ELEMENT\u003d26ff4803-b634-4c6c-b96a-0ccc01fbf1ea, element-6066-11e4-a52e-4f735466cecf\u003d26ff4803-b634-4c6c-b96a-0ccc01fbf1ea}]}]\nCapabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 99.0.4844.82, chrome: {chromedriverVersion: 99.0.4844.51 (d537ec02474b5..., userDataDir: C:\\Users\\LENOVO\\AppData\\Loc...}, goog:chromeOptions: {debuggerAddress: localhost:56485}, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), se:cdp: ws://localhost:56485/devtoo..., se:cdpVersion: 99.0.4844.82, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:virtualAuthenticators: true}\nSession ID: 62cca6d17706f526597471507dd6d0fe\r\n\tat sun.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)\r\n\tat sun.reflect.NativeConstructorAccessorImpl.newInstance(Unknown Source)\r\n\tat sun.reflect.DelegatingConstructorAccessorImpl.newInstance(Unknown Source)\r\n\tat java.lang.reflect.Constructor.newInstance(Unknown Source)\r\n\tat org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:200)\r\n\tat org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:133)\r\n\tat org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:53)\r\n\tat org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:184)\r\n\tat org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:164)\r\n\tat org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:139)\r\n\tat org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:559)\r\n\tat org.openqa.selenium.remote.RemoteWebDriver.executeScript(RemoteWebDriver.java:493)\r\n\tat local.resource.BaseClass.javascriptClick(BaseClass.java:142)\r\n\tat mag.practice.TargetStepDefinition.that_way_go_to_the_addto_cart(TargetStepDefinition.java:49)\r\n\tat ✽.That way go to the addto cart(src/test/resources/Features/Target.feature:7)\r\n",
+              "duration": 13337167400,
+              "status": "failed"
+            },
+            "line": 7,
+            "name": "That way go to the addto cart",
+            "match": {
+              "location": "TargetStepDefinition.that_way_go_to_the_addto_cart()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 24400,
+              "status": "skipped"
+            },
+            "line": 8,
+            "name": "if reach the login page close the browser with JVM",
+            "match": {
+              "location": "TargetStepDefinition.if_reach_the_login_page_close_the_browser_with_JVM()"
+            },
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@US-Shopping"
+          }
+        ]
+      }
+    ],
+    "name": "Verify one full flow of order the product",
+    "description": "",
+    "id": "verify-one-full-flow-of-order-the-product",
+    "keyword": "Feature",
+    "uri": "src/test/resources/Features/Target.feature",
+    "tags": [
+      {
+        "name": "@US-Shopping",
+        "type": "Tag",
+        "location": {
+          "line": 1,
+          "column": 1
+        }
+      }
+    ]
+  }
+]

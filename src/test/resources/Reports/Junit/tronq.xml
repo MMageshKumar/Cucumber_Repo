@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<testsuite failures="0" name="cucumber.runtime.formatter.JUnitFormatter" skipped="0" tests="1" time="9.434553">
+    <testcase classname="Verify the functions of PlugIn Report Generation of Cucumber" name="First ensure the invalid login of the face book page" time="9.434553">
+        <system-out><![CDATA[Given with good internet connection browser and url launched page one.......passed
+When give the username "LegendSaravana" and password "bestbestbest" corresponding area wise one.passed
+Then press the login button and wait a second see the negative result one...passed
+]]></system-out>
+    </testcase>
+</testsuite>
